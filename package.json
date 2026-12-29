@@ -1,0 +1,55 @@
+{
+  "name": "copylane",
+  "version": "0.1.0",
+  "description": "中文创作者多平台发布流水线：一条主文案 → 抖音/小红书/B站/视频号各平台版本（字数与风格规范）→ 自动合规检查（copylint）→ 发布检查单",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "build": "tsc",
+    "pretest": "npm run build",
+    "test": "node --test test/lane.test.mjs"
+  },
+  "keywords": [
+    "creator",
+    "publish",
+    "weibo",
+    "douyin",
+    "xiahongshu",
+    "copywriting",
+    "CLI"
+  ],
+  "author": "leizhihai",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "copylane": "dist/cli.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "copylint": "github:leizhihai/copylint"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leizhihai/copylane.git"
+  },
+  "bugs": {
+    "url": "https://github.com/leizhihai/copylane/issues"
+  },
+  "homepage": "https://github.com/leizhihai/copylane#readme"
+}
